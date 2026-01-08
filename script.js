@@ -8,7 +8,7 @@ let t=10;
  
 setInterval(()=>{
     if(t===-1){
-        timer.innerHTML="Time's up!";
+        timer.innerHTML="Time' up!";
         return;
     }else if(t<10){
      timer.innerHTML="00:0"+(t);
